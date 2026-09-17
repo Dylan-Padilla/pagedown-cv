@@ -167,7 +167,7 @@ CV %<>% print_section('data_com')
 ```
 
 
-RECENT TALKS, INVITED TALKS, WORKSHOPS ATTENDED {data-icon=users}
+SELECTED TALKS, INVITED TALKS, WORKSHOPS ATTENDED {data-icon=users}
 --------------------------------------------------------------------------------
 
 
