@@ -103,8 +103,8 @@ Dylan Padilla {#title}
 --------------------------------------------------------------------------------
 
 <p align="justify">
-I am a G. Evelyn Hutchinson Postdoctoral Associate at [Yale University](https://yibs.yale.edu/hutchinson-fellows). My research focuses on the interplay between evolutionary genomics and ecology to identify the processes that give rise to high diversification rates across the tree of life. In doing so, I use population genetic models and phylogenetic comparative methods to generate hypotheses and draw broad conclusions that can be applied to wide ranges of taxa (e.g., [see here](https://doi.org/10.32942/X26D3R)).<br><br>
-Also, I enjoy coding and developing new programming tools to solve specific problems in the field of evolutionary biology; check my latest programming project [here](https://www.youtube.com/@asnamnat9152/shorts).
+I am a Postdoctoral Associate at [Yale University](https://yibs.yale.edu/hutchinson-fellows). My research focuses on the interplay between evolutionary genomics and ecology to identify the processes that give rise to high diversification rates across the tree of life. In doing so, I use population genetic models and phylogenetic comparative methods to generate hypotheses and draw broad conclusions that can be applied to wide ranges of taxa (e.g., [see here](https://doi.org/10.32942/X26D3R)).<br><br>
+Also, I am passionate about teaching, coding, and developing new programming tools to solve specific problems in the field of evolutionary biology.  Check my latest programming and teaching project [here](https://www.youtube.com/@asnamnat9152/shorts).
 </p>
 
 ```{r}
